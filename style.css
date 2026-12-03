@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightyellow;
+    padding: 65px 30px 30px 30px;
+    min-height: 800;
+}
+h1, h2 { color: darkorange }
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: darkorange;
+    color: white;
+    padding: 14px 20px;
+}
+
+.section-label {
+    position: sticky;
+    top: 55px;
+    background-color: darkorange;
+    color: white;
+    padding: 10px 20px;
+    margin: 15px 0 8px;
+}
